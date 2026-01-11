@@ -1,0 +1,74 @@
+body {
+    font-family: "Microsoft JhengHei", Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* 標題區 */
+header {
+    background-color: #2c7be5;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Banner */
+.banner img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+/* 內容區塊 */
+.content {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 8px;
+}
+
+.content h2 {
+    border-left: 6px solid #2c7be5;
+    padding-left: 10px;
+}
+
+/* 活動資訊 */
+.info ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* 下載按鈕 */
+.download {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background-color: #2c7be5;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #1a5bb8;
+}
+
+/* 頁尾 */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
